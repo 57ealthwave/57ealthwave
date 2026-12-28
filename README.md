@@ -1,16 +1,13 @@
-## Hi there 👋
+### hey, i'm 57ealthwave 👋
 
-<!--
-**57ealthwave/57ealthwave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data enthusiast turning messy datasets into clear, actionable stories. Based in Singapore.
 
-Here are some ideas to get you started:
+- usually building small tools nobody asked for
+- happy to pair on open-source stuff
+- keeps notes about analytics that will never be published
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=57ealthwave&hide_border=true&theme=rogue" alt="Contribution graph" />
+
+<img width="99%" src="https://github-profile-trophy.vercel.app/?username=57ealthwave&theme=calm&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
+
+<img src="https://img.shields.io/badge/Python-58a6ff?style=for-the-badge&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Jupyter-58a6ff?style=for-the-badge&logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/NumPy-58a6ff?style=for-the-badge&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/SQL-58a6ff?style=for-the-badge&logoColor=white" alt="SQL" />
